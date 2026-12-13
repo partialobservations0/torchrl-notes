@@ -1,0 +1,14 @@
+#
+intro.ipynb
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache/
+*.pydist/
+*.egg-info/
+dist/
+
+.vscode/
+.venv/
+.env/
